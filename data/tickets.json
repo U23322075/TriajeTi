@@ -1,0 +1,14 @@
+[
+ {"id":"T001","area":"Comercial","categoria":"red","sintoma":"sin_servicio","usuarios":25,"servicio":"erp","abierto":"2026-11-02T09:00","cerrado":"2026-11-02T11:30"},
+ {"id":"T002","area":"Repuestos","categoria":"impresora","sintoma":"lento","usuarios":1,"servicio":"impresion","abierto":"2026-11-02T10:15","cerrado":"2026-11-03T09:00"},
+ {"id":"T003","area":"Comercial","categoria":"correo","sintoma":"intermitente","usuarios":6,"servicio":"correo","abierto":"2026-11-03T08:40","cerrado":"2026-11-03T15:00"},
+ {"id":"T004","area":"Finanzas","categoria":"erp","sintoma":"sin_servicio","usuarios":12,"servicio":"erp","abierto":"2026-11-03T14:00","cerrado":"2026-11-03T16:10"},
+ {"id":"T005","area":"Repuestos","categoria":"impresora","sintoma":"sin_servicio","usuarios":2,"servicio":"impresion","abierto":"2026-11-04T09:20","cerrado":"2026-11-05T10:00"},
+ {"id":"T006","area":"Operaciones","categoria":"vpn","sintoma":"intermitente","usuarios":8,"servicio":"vpn","abierto":"2026-11-04T11:00","cerrado":"2026-11-04T19:00"},
+ {"id":"T007","area":"Comercial","categoria":"red","sintoma":"lento","usuarios":10,"servicio":"red","abierto":"2026-11-05T08:30","cerrado":"2026-11-05T12:00"},
+ {"id":"T008","area":"Repuestos","categoria":"impresora","sintoma":"sin_servicio","usuarios":1,"servicio":"impresion","abierto":"2026-11-06T10:00","cerrado":"2026-11-06T17:00"},
+ {"id":"T009","area":"Finanzas","categoria":"acceso","sintoma":"sin_servicio","usuarios":1,"servicio":"erp","abierto":"2026-11-06T09:10","cerrado":"2026-11-06T09:50"},
+ {"id":"T010","area":"Operaciones","categoria":"vpn","sintoma":"sin_servicio","usuarios":15,"servicio":"vpn","abierto":"2026-11-09T08:00","cerrado":"2026-11-09T14:00"},
+ {"id":"T011","area":"Repuestos","categoria":"impresora","sintoma":"lento","usuarios":1,"servicio":"impresion","abierto":"2026-11-09T15:00","cerrado":"2026-11-10T10:00"},
+ {"id":"T012","area":"Comercial","categoria":"correo","sintoma":"lento","usuarios":3,"servicio":"correo","abierto":"2026-11-10T09:00","cerrado":null}
+]
